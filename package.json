@@ -1,11 +1,17 @@
+
+
+
 {
   "name": "my-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://AnefuIII.github.io/ocheai.com/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
   },
